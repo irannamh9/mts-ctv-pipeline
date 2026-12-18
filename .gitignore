@@ -1,0 +1,68 @@
+# =============================================================================
+# CRITICAL: Protect Patient Health Information (PHI) & Large Medical Volumes
+# =============================================================================
+*.dcm
+*.DCM
+*.ima
+*.IMA
+*.nii
+*.nii.gz
+*.nrrd
+*.seg.nrrd
+*.mha
+*.mhd
+*.raw
+
+# Local scan directories, pipeline outputs & clinical summary spreadsheets
+DVT Scans/
+scans/
+data/
+patients/
+dicom*/
+mts_output*/
+mts_results*/
+demo_*out*/
+results*/
+cohort_mts_summary.csv
+cohort_mts_summary.json
+mts_report.json
+mts_qc_report.png
+dicom_overlay_series/
+segmentations/
+segmentations_vista3d/
+
+# =============================================================================
+# Python, Virtual Environments & Model Caches
+# =============================================================================
+mts_venv/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model weight files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# =============================================================================
+# macOS & Editor Artifacts
+# =============================================================================
+.DS_Store
+._*
+__MACOSX/
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo
