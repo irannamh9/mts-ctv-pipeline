@@ -1,0 +1,19 @@
+# Core scientific & medical imaging pipeline (Python 3.10 - 3.12 recommended)
+numpy>=1.24.0
+scipy>=1.10.0
+nibabel>=5.1.0
+SimpleITK>=2.3.0
+matplotlib>=3.7.0
+
+# Deep learning & TotalSegmentator backend
+torch>=2.1.0
+torchvision>=0.16.0
+TotalSegmentator>=2.2.0
+
+# MONAI VISTA-3D backend (--backend vista3d)
+monai>=1.4.0
+huggingface_hub>=0.23.0
+
+# Clinical DICOM-Overlay & DICOM-SEG export (--export-dicom-overlay / --export-dicom-seg)
+pydicom>=2.4.0
+highdicom>=0.22.0
