@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36548082/README.md)
-# mts-ctv-pipeline
-Automated 3D CT venography pipeline for May-Thurner Syndrome (iliac vein compression) quantification &amp; iliofemoral DVT HU screening using TotalSegmentator and MONAI VISTA-3D, with PACS batch processing and 3D Slicer / DICOM-SEG export. 
 # May-Thurner Syndrome (MTS) & Iliofemoral DVT CT Venography Pipeline
 
 An automated, open-source 3D CT venography (CTV) pipeline for anatomical segmentation, **May-Thurner iliac vein compression quantification**, **intraluminal DVT Hounsfield Unit (HU) screening**, and **clinical DICOM / 3D Slicer export**.
@@ -197,6 +194,24 @@ See [`monai_ctv_datasets_and_models.md`](./monai_ctv_datasets_and_models.md) for
 
 ## Acknowledgments
 
-* [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) (Wasserthal et al., *Radiology: Artificial Intelligence*, 2023)
-* [MONAI](https://monai.io/) & [VISTA-3D](https://huggingface.co/MONAI/vista3d) (He et al., CVPR 2025)
-* [SimpleITK](https://simpleitk.org/), [NiBabel](https://nipy.org/nibabel/), [pydicom](https://pydicom.github.io/), and [highdicom](https://highdicom.readthedocs.io/)# mts-ctv-pipeline
+This pipeline builds directly upon the work of the open-source medical imaging and deep learning communities:
+
+### AI Segmentation Models & Deep Learning Frameworks
+* **[TotalSegmentator](https://github.com/wasserth/TotalSegmentator)** — Wasserthal, J., Breit, H.-C., Meyer, M. T., et al. *"TotalSegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images."* *Radiology: Artificial Intelligence*, 2023; 5(5): e230024. (`https://doi.org/10.1148/ryai.230024`).
+* **[nnU-Net](https://github.com/MIC-DKFZ/nnUNet)** — Isensee, F., Jaeger, P. F., Kohl, S. A. A., Petersen, J., & Maier-Hein, K. H. *"nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation."* *Nature Methods*, 2021; 18: 203–211 (underlying backbone of TotalSegmentator).
+* **[MONAI](https://monai.io/) & [VISTA-3D](https://huggingface.co/MONAI/vista3d)** — Cardoso, M. J., et al. (Project MONAI) and He, Y., Guo, P., Tang, Y., et al. *"VISTA3D: A Unified Segmentation Foundation Model For 3D Medical Imaging."* *CVPR*, 2025 (pretrained weights hosted via MONAI Model Zoo / Hugging Face).
+* **[PyTorch](https://pytorch.org/)** — Deep learning runtime enabling CUDA, Apple Silicon Metal (`mps`), and CPU inference.
+
+### Medical Imaging, DICOM & Scientific Computing
+* **[SimpleITK](https://simpleitk.org/)** — Yaniv, Z., Lowekamp, B. C., Johnson, H. J., & Beare, R. *"SimpleITK Image-Analysis Notebooks: a Collaborative Environment for Education and Reproducible Research."* *Journal of Digital Imaging*, 2018; 31(3): 290–303.
+* **[NiBabel](https://nipy.org/nibabel/)** — Canonical RAS+ orientation handling and NIfTI I/O.
+* **[pydicom](https://pydicom.github.io/)** & **[highdicom](https://highdicom.readthedocs.io/)** — Bridge, C. P., Gorman, C., Pieper, S., et al. *"Highdicom: a Python Library for Standardized Encoding of Image Annotations and Machine Learning Model Outputs in Pathology and Radiology."* *Journal of Digital Imaging*, 2022; 35: 1719–1737.
+* **[NumPy](https://numpy.org/)**, **[SciPy](https://scipy.org/)**, and **[Matplotlib](https://matplotlib.org/)** — Core 3D Euclidean distance transforms, perpendicular reslicing, and QC figure rendering.
+
+### Clinical Visualization & Interoperability Standards
+* **[3D Slicer](https://www.slicer.org/)** & the **`QuantitativeReporting`** extension — Fedorov, A., Beichel, R., Kalpathy-Cramer, J., et al. *"3D Slicer as an image computing platform for the Quantitative Imaging Network."* *Magnetic Resonance Imaging*, 2012; 30(9): 1323–1341.
+* **DICOM & SNOMED CT Standards** — Used for standardized anatomical coding and CIELab color encoding in exported DICOM-SEG objects.
+
+### Clinical & Institutional Credits *(Customize Before Publishing)*
+* **Clinical Guidance & Domain Expertise:** Department of Interventional Radiology, Jawaharlal Nehru Medical College, Belagavi — for clinical workflow validation, CT venography protocol insights, and May-Thurner / DVT evaluation criteria.
+* **Development Assistance:** Built by Dr Iranna M Hittalamani, Assistant Professor of Interventional Radiology with open-source tooling and AI-assisted software engineering.
